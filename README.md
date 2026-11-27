@@ -150,7 +150,7 @@ urlshot/
 
 ## License
 
-MIT — Farbod. See [LICENSE](LICENSE).
+MIT — URLShot contributors. See [LICENSE](LICENSE).
 
 ## مستندات فارسی
 
@@ -159,4 +159,4 @@ MIT — Farbod. See [LICENSE](LICENSE).
 - **اجرا:** ابتدا دستور `pip install -r requirements.txt` را اجرا کنید، سپس سرور را با `uvicorn app.main:app --reload` راه‌اندازی کنید.
 - **تست:** تست‌ها روی یک پایگاه‌داده موقت اجرا می‌شوند؛ کافی است در ریشه پروژه دستور `pytest -q` را اجرا کنید.
 - **نکات طراحی:** عملیات نوشتن با یک قفل threading سری می‌شوند، کدها با ماژول secrets ساخته می‌شوند و تاریخ انقضا به‌صورت رشته ISO-8601 UTC ذخیره می‌شود.
-- **مجوز:** این پروژه تحت مجوز MIT منتشر شده و متعلق به Farbod است.
+- **مجوز:** این پروژه تحت مجوز MIT منتشر شده و متعلق به پروژه URLShot است.
